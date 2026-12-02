@@ -15,4 +15,8 @@ Cada jogador rola um dado; quem tirar o maior número vence a rodada. Um placar 
 ## Como rodar
 Abra o `index.html` no navegador (ou use a extensão Live Server).
 
+## Limitações conhecidas
+- Sem testes automatizados.
+- O placar se perde ao recarregar a página.
+
 Projeto do módulo 16 do curso Full Stack Turbo (TipsCode), com o desafio de refatoração resolvido.
